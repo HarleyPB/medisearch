@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar contraseña | BuscaMed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenedor">
+        <div class="logo"><span class="rojo" aria-hidden="true">✚</span> BuscaMed</div>
+
+        <h1>¿Olvidaste tu contraseña?</h1>
+        <p>No te preocupes. Ingresa tu correo para recuperarla.</p>
+
+        <form id="form-recuperar" action="#" method="post">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" autocomplete="email" required>
+
+            <button type="submit">Recuperar contraseña</button>
+
+            <a href="inicio.html" class="volver">Volver a iniciar sesión</a>
+        </form>
+    </main>
+
+    <script>
+        // Demo sin backend: confirma el envío y limpia el formulario.
+        document.getElementById('form-recuperar').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Para continuar revisa tu correo electrónico');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
